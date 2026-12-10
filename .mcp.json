@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "joovoice": {
+      "type": "http",
+      "url": "https://app.joovoice.com/mcp"
+    }
+  }
+}
